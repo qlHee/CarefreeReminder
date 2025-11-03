@@ -1,0 +1,29 @@
+提醒事项
+客户端：web
+数据云端存储，每个设备访问时数据都保持不变。
+
+每个事件的信息：
+1.ID
+2.Name
+3.Importance (1-9)
+4.Deadline (hour,day,month,year)
+5.Start Time (hour,day,month,year)
+6.Finish Time (hour,day,month,year)
+
+系统要求：
+Doing page:
+按deadline从早到晚排序，显示deadline（精确到小时）。
+according Importance show gradient colors: white(1)->yellow->red(9)
+按Importance分配每个事项的显示大小，最大的事项（9）是最小的事项（1）的5倍。
+
+Coming page:
+按start time从早到晚排序，显示start time。
+according Importance show gradient colors: white(1)->yellow->red(9)
+
+Done page:
+按Finish Time从最近到最远排序，显示Finish Time。
+according Importance show gradient colors: white(1)->yellow->red(9)
+
+Add Matter Bottun（在三个page栏右边）:
+Enter Name, Importance (default: 4), Deadline (default: one day after now), Start Time (default: now).
+
